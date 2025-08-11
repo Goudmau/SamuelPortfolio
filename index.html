@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Samuel Chapelaine - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <nav class="nav">
+  <div class="logo">Samuel Chapdelaine</div>
+  <div id="menu-toggle" class="menu-toggle">☰</div>
+  <ul id="nav-links" class="nav-links">
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#experience">Expérience</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+
+  <main>
+    <section id="accueil" class="section accueil container">
+      <div class="accueil__content">
+        <h1 class="accueil__title">Bonjour, je suis <span class="highlight">Samuel Chapelaine</span></h1>
+        <p class="accueil__subtitle">Jeune développeur web passionné, déterminé à devenir le meilleur dans tout ce que je fais.</p>
+        <a href="#projets" class="btn">Voir mes projets</a>
+      </div>
+      <div class="accueil__image">
+        <img src="./photo_goudmau.jpg" alt="Samuel Chapelaine" />
+      </div>
+    </section>
+
+    <section id="apropos" class="section container">
+      <h2 class="section__title">À propos de moi</h2>
+      <div class="apropos__content">
+        <div class="apropos__texte">
+          <p>
+            Je m’appelle Samuel Chapelaine, je suis passionné par le code. Je maîtrise HTML, CSS, JavaScript et Python, et j’aime créer des sites web et des applications modernes et fonctionnelles. J’apprends aussi à utiliser Firebase pour gérer les données et l’authentification.
+          </p>
+          <p>
+            Je suis motivé, curieux et toujours prêt à relever de nouveaux défis pour progresser et devenir un développeur complet.
+          </p>
+        </div>
+        <div class="apropos__photo">
+          <img src="./photo_sami.jpg" alt="Photo de Samuel" />
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <h2 class="section__title">Mon expérience & compétences</h2>
+      <div class="experience__content">
+        <div class="experience__summary">
+          <p>
+            Je code depuis plus de 4 ans maintenant, en combinant autodidaxie et projets personnels.
+            Passionné par le développement web, j'ai appris et utilisé plusieurs technologies clés pour construire des sites et applications modernes.
+          </p>
+        </div>
+        <ul class="experience__skills-list">
+          <li><strong>Langages :</strong> HTML, CSS, JavaScript, Python</li>
+          <li><strong>Frameworks & bibliothèques :</strong> Pygame</li>
+          <li><strong>Bases de données et backend :</strong> Firebase (Authentication, Firestore)</li>
+          <li><strong>Outils et plateformes :</strong> VS Code, Git, Chrome DevTools</li>
+          <li><strong>Autres compétences :</strong> Responsive design, UX/UI, gestion de projet, déploiement</li>
+        </ul>
+        <div class="experience__timeline">
+          <h3>Mon parcours en quelques chiffres</h3>
+          <ul>
+            <li><strong>4+ ans</strong> d'apprentissage autodidacte et pratique</li>
+            <li><strong>100+ heures</strong> d'entraînement intensif au JavaScript</li>
+            <li><strong>30+</strong> projets personnels et client livrés</li>
+            <li><strong>Maîtrise</strong> complète de Firebase Authentication et Firestore</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section container">
+      <h2 class="section__title">Mes projets</h2>
+      <div class="projets__grid">
+        <article class="projet__carte">
+          <h3 class="projet__titre">Site coiffeuse</h3>
+          <p class="projet__desc">Site personnalisé avec prise de rendez-vous.</p>
+          <a href="https://goudmau.github.io/Coiffure-elegance/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Voir le projet</a>
+        </article>
+        <article class="projet__carte">
+          <h3 class="projet__titre">Site CoFriendly (en construction)</h3>
+          <p class="projet__desc">Site pour se faire des amis.</p>
+          <a href="https://goudmau.github.io/CoFriendly/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Voir le projet</a>
+        </article>
+        <article class="projet__carte">
+          <h3 class="projet__titre">Plusieurs Site à venir</h3>
+          <p class="projet__desc">Je suis actuellement entrain de dévlopper plusieur site et projet</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2 class="section__title">Contactez-moi</h2>
+      <form class="form" id="contact-form" action="https://formsubmit.co/goudmau@gmail.com" method="POST">
+        <input type="text" name="nom" placeholder="Nom complet" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Samuel Chapelaine. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
